@@ -25,10 +25,10 @@ tools/build_type_uids.py      regenerates type_uids.json from geoh5py
 
 ## Use the skill
 
-Install as a Claude Code plugin from this folder (or its git URL):
+Install as a Claude Code plugin from GitHub (or from a local clone's path):
 
 ```
-/plugin marketplace add C:\path\to\geoh5-ai
+/plugin marketplace add derek-kinakin/geoh5-ai-skill
 /plugin install geoh5@geoh5-ai
 ```
 

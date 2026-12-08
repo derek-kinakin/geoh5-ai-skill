@@ -11,7 +11,7 @@ requires-python = ">=3.12"
 license = "MIT"
 keywords = ["geoh5", "geoscience-analyst", "hdf5", "claude-skill"]
 authors = [
-  { name = "U.N. Owen", email = "void@some.where" },
+  { name = "Derek Kinakin" },
 ]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -23,6 +23,9 @@ dependencies = [
   "h5py>=3.14",
   "numpy>=2",
 ]
+
+[project.urls]
+Source = "https://github.com/derek-kinakin/geoh5-ai-skill"
 
 [project.optional-dependencies]
 test = [

@@ -1,7 +1,7 @@
 {
   "name": "geoh5-ai",
   "owner": {
-    "name": "geoh5-ai maintainers"
+    "name": "Derek Kinakin"
   },
   "description": "Knowledge of the geoh5 (GEOSCIENCE ANALYST) file format for AI agents.",
   "plugins": [
