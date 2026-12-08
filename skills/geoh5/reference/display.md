@@ -65,7 +65,12 @@ Per entity, in the `Metadata` JSON dataset (objects, and drillhole/other groups)
                                              "Name": "NAD83 / UTM zone 14N"}}}
 ```
 
-- Absent on most objects. `"Unknown"` code means unset. geoh5py exposes
+- Absent on most objects. `"Unknown"` code means unset. GA writes it only on
+  objects it imports (GA 4.5–4.9: Flin Flon demo file, only the `DEM` grid of
+  ~140 entities; Hanson Lake files, only the imported grid); objects created in
+  GA get none. No file-level CRS exists, but all entities share one frame, so a
+  CRS stored on any entity applies to the whole file (geoh5-qgis uses it as the
+  fallback when every stored code agrees). geoh5py exposes
   `entity.coordinate_reference_system`, default `{"Code": "Unknown", "Name": "Unknown"}`.
 - Mine grids have no EPSG code. Ask the user or keep a per-file override.
 - geoh5 has no reprojection; coordinates are a local Cartesian frame.
