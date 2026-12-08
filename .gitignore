@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Sample files stay out until their licence is checked
+*.geoh5
+*.geoh5.bak

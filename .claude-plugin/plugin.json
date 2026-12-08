@@ -1,0 +1,6 @@
+{
+  "name": "geoh5",
+  "version": "0.1.0",
+  "description": "geoh5 (GEOSCIENCE ANALYST) file format knowledge: verified HDF5 layout, object geometry rules, gotchas, an inspection script and tested h5py reference readers.",
+  "keywords": ["geoh5", "geoscience-analyst", "geoh5py", "hdf5", "geology"]
+}

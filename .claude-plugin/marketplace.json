@@ -1,0 +1,14 @@
+{
+  "name": "geoh5-ai",
+  "owner": {
+    "name": "geoh5-ai maintainers"
+  },
+  "description": "Knowledge of the geoh5 (GEOSCIENCE ANALYST) file format for AI agents.",
+  "plugins": [
+    {
+      "name": "geoh5",
+      "source": "./",
+      "description": "geoh5 (GEOSCIENCE ANALYST) file format knowledge for agents: layout, gotchas, inspection script, reference readers."
+    }
+  ]
+}

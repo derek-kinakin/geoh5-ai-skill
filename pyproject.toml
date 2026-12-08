@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "geoh5-ai"
+dynamic = ["version"]
+description = "geoh5 format knowledge for AI agents: a Claude skill plus tested reference readers"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+keywords = ["geoh5", "geoscience-analyst", "hdf5", "claude-skill"]
+authors = [
+  { name = "U.N. Owen", email = "void@some.where" },
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+  "h5py>=3.14",
+  "numpy>=2",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8",
+  "geoh5py>=0.13.1",
+]
+
+[tool.hatch.version]
+path = "src/geoh5_ai/__about__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/geoh5_ai"]
+
+[tool.hatch.envs.default]
+features = ["test"]
+
+[tool.hatch.envs.default.scripts]
+test = "pytest {args}"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q --strict-markers"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "D"]
+ignore = ["D105", "D107"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+"tools/*" = ["D"]
